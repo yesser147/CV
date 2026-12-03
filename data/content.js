@@ -89,8 +89,27 @@ const CONTENT = {
 
   /* ─────────────── Projects ───────────────
      categories → used by the filter buttons (any words you like)
-     github / demo → optional, leave "" or remove the line if none      */
+     github / demo / image → optional, leave "" or remove the line if none
+     featured: true → full-width card with the image beside the text       */
   projects: [
+    {
+      title: "AutoRAG: Self-Configuring Multi-Domain RAG",
+      featured: true,
+      image: "assets/projects/autorag.webp",
+      description:
+        "Ask questions about documents from any domain (PDF, scans, Word, Excel, slides...) and get answers " +
+        "**only from those documents**, citing the exact file and page. Instead of one fixed pipeline, AutoRAG " +
+        "**decides by itself** how to read each page, split each document and answer each question, and shows why.",
+      highlights: [
+        "Per-page triage and quality gate: layout analysis, OCR or a vision model, only where needed.",
+        "Document profiling picks the chunking strategy (per article, question, page or table rows); documents are grouped into knowledge collections automatically.",
+        "Query router: hybrid search (bge-m3 + BM25, reranked), comparisons, summaries, and **read-only SQL** for counting questions over tables.",
+        "Multi-vendor LLMs with automatic fallback (NVIDIA NIM, Groq) through LiteLLM.",
+        "Measured against fixed pipelines on 392 pages and 75 questions: right passage first **0.80 → 0.91**, MRR **0.88 → 0.94**.",
+      ],
+      stack: ["Python", "FastAPI", "Angular", "Docling", "Qdrant", "LiteLLM", "PostgreSQL", "Celery", "Docker"],
+      categories: ["AI", "Web"],
+    },
     {
       title: "AI-Powered University Management Portal",
       description:

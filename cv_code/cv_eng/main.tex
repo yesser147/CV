@@ -159,7 +159,25 @@ Video Games\\[0.8em]
 \vspace{0.3em}
 
 % ── Academic Projects (page 1) ────────────────────────────────
-\section*{Academic Projects}
+\section*{Projects}
+\begin{tabular}{r| p{0.52\textwidth}}
+  \cvevent{2026}%
+          {AutoRAG: Self-Configuring Multi-Domain RAG}%
+          {Python · FastAPI · Angular · Docling · Qdrant · LiteLLM}{Personal}%
+          {Answers questions over documents from any domain with page citations, and
+           decides by itself how to read each page, split each document and answer
+           each question.}\\
+  & \textbullet\ Page triage (layout, OCR or vision model), document profiling to
+    choose the chunking strategy, query routing with read-only SQL over tables.\\
+  & \textbullet\ Hybrid search (bge-m3 + BM25, reranked) and multi-vendor LLM
+    fallback (NVIDIA NIM, Groq).\\
+  & \textbullet\ Beats a fixed pipeline on 392 pages and 75 questions: right
+    passage first 0.80~$\rightarrow$~0.91.\\
+\end{tabular}
+
+\newpage
+
+% ── Academic Projects (page 2) ────────────────────────────────
 \begin{tabular}{r| p{0.52\textwidth}}
   \cvevent{2025}%
           {AI-Powered University Management Portal}%
@@ -167,12 +185,7 @@ Video Games\\[0.8em]
           {Advanced university administration system featuring an autonomous AI agent capable of querying the database and running automated verification pipelines.}\\
   & \textbullet\ Engineered automatic absence tracking and AI-driven validation workflows.\\
   & \textbullet\ \faGithub\ \texttt{https://github.com/yesser147/PFA}\\
-\end{tabular}
-
-\newpage
-
-% ── Academic Projects (page 2) ────────────────────────────────
-\begin{tabular}{r| p{0.52\textwidth}}
+  \noalign{\vspace{0.6em}}
   \cvevent{2025}%
           {IoT Vehicle Tilt \& Anomaly Detection System}%
           {React · Arduino · MQTT · Supabase}{Academic}%
@@ -183,7 +196,7 @@ Video Games\\[0.8em]
   & \textbullet\ Used Supabase for real-time data storage and Hive for local
     caching on the React front-end.\\
   & \textbullet\ \faGithub\ \texttt{https://github.com/yesser147/SafeRide}\\
-  \noalign{\vspace{0.9em}}
+  \noalign{\vspace{0.6em}}
   \cvevent{2025}%
           {Mobile App — University Attendance Tracking}%
           {Flutter · XAMPP · MySQL}{Academic}%
@@ -191,27 +204,27 @@ Video Games\\[0.8em]
            student attendance management.}\\
   & \textbullet\ Dynamic management of students, teachers, and classes.\\
   & \textbullet\ \faGithub\ \texttt{https://github.com/yesser147/projet\_mobil}\\
-  \noalign{\vspace{0.9em}}
+  \noalign{\vspace{0.6em}}
   \cvevent{2025}%
           {University Enterprise Network Architecture}%
           {EVE-NG · Cisco iOS · Routing}{Academic}%
           {Designed, deployed, and simulated a comprehensive university network topology layout with secure access controls and routing policies.}\\
   & \textbullet\ Established isolated network environments with distinct privilege levels and bandwidth limits for Administrators, Teachers, and Students.\\
-  \noalign{\vspace{0.9em}}
+  \noalign{\vspace{0.6em}}
   \cvevent{2025}%
           {Full-Stack Professional Network Platform}%
           {Express.js · Node.js · MongoDB}{Academic}%
           {LinkedIn-style platform — profile management, social feeds, and
            backend relation mapping with secure authentication.}\\
   & \textbullet\ \faGithub\ \texttt{https://github.com/yesser147/linkedinSocialMedia}\\
-  \noalign{\vspace{0.9em}}
+  \noalign{\vspace{0.6em}}
   \cvevent{2024}%
           {Data Classification \& Visualisation}%
           {Python · Machine Learning}{Academic}%
           {Classification pipelines with automated preprocessing and performance
            visualisation. Stack: Scikit-learn, Pandas, Matplotlib.}\\
   & \textbullet\ \faGithub\ \texttt{https://github.com/yesser147/ml}\\
-  \noalign{\vspace{0.9em}}
+  \noalign{\vspace{0.6em}}
   \cvevent{2024}%
           {Desktop Professional Networking App}%
           {Java 8 · JavaFX · Scene Builder}{Academic}%
@@ -219,7 +232,7 @@ Video Games\\[0.8em]
            interaction management.}
 \end{tabular}
 
-\vspace{1.6em}
+\vspace{1em}
 
 % ── Certifications + Soft Skills  |  Languages ───────────────
 \begin{minipage}[t]{0.42\textwidth}
@@ -233,7 +246,7 @@ Video Games\\[0.8em]
   Certiport & Microsoft Specialist Word
 \end{tabular}
 
-\vspace{1em}
+\vspace{0.6em}
 \section*{Soft Skills}
 \begin{tabular}{@{}l @{\hspace{0.8em}} l@{}}
   \textbullet\ Teamwork      & \textbullet\ Communication\\

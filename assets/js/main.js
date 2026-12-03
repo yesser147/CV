@@ -136,7 +136,9 @@
           </div>` : ""}
         <div class="project-grid">
           ${list(C.projects, (p) => `
-            <article class="card project reveal" data-categories="${esc((p.categories || []).join("|"))}">
+            <article class="card project reveal${p.featured ? " featured" : ""}" data-categories="${esc((p.categories || []).join("|"))}">
+              ${p.image ? `<img class="project-img" src="${esc(p.image)}" alt="${esc(p.title)} screenshot" loading="lazy" />` : ""}
+              <div class="project-body">
               <div class="project-top">
                 <span class="project-cats mono">${esc((p.categories || []).join(" · "))}</span>
                 <div class="project-links">
@@ -148,6 +150,7 @@
               <p class="project-desc">${rich(p.description)}</p>
               ${p.highlights?.length ? `<ul class="bullets small">${list(p.highlights, (h) => `<li>${rich(h)}</li>`)}</ul>` : ""}
               <div class="project-foot">${tags(p.stack || [], "tag tag-sm")}</div>
+              </div>
             </article>`)}
         </div>`;
     },

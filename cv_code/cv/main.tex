@@ -161,7 +161,26 @@ Jeux Vidéo\\[0.8em]
 \vspace{0.3em}
 
 % ── Projets Académiques (page 1) ─────────────────────────────
-\section*{Projets Académiques}
+\section*{Projets}
+\begin{tabular}{r| p{0.52\textwidth}}
+  \cvevent{2026}%
+          {AutoRAG : RAG Multi-Domaine Auto-Configurable}%
+          {Python · FastAPI · Angular · Docling · Qdrant · LiteLLM}{Personnel}%
+          {Répond aux questions sur des documents de tout domaine en citant la page,
+           et choisit seul comment lire chaque page, découper chaque document et
+           traiter chaque question.}\\
+  & \textbullet\ Tri des pages (mise en page, OCR ou modèle de vision), profilage
+    des documents pour choisir le découpage, routage des questions avec SQL en
+    lecture seule sur les tableaux.\\
+  & \textbullet\ Recherche hybride (bge-m3 + BM25, reranking) et LLM
+    multi-fournisseurs avec bascule automatique (NVIDIA NIM, Groq).\\
+  & \textbullet\ Meilleur qu'un pipeline fixe sur 392 pages et 75 questions :
+    bon passage en premier 0,80~$\rightarrow$~0,91.\\
+\end{tabular}
+
+\newpage
+
+% ── Projets Académiques (page 2) ─────────────────────────────
 \begin{tabular}{r| p{0.52\textwidth}}
   \cvevent{2025}%
           {Portail de Gestion Universitaire Propulsé par l'IA}%
@@ -169,12 +188,7 @@ Jeux Vidéo\\[0.8em]
           {Système d'administration universitaire avancé doté d'un agent IA autonome capable d'interroger la base de données et d'exécuter des pipelines de vérification automatisés.}\\
   & \textbullet\ Conception du suivi automatique des absences et de flux de travail de validation basés sur l'IA.\\
   & \textbullet\ \faGithub\ \texttt{https://github.com/yesser147/PFA}\\
-\end{tabular}
-
-\newpage
-
-% ── Projets Académiques (page 2) ─────────────────────────────
-\begin{tabular}{r| p{0.52\textwidth}}
+  \noalign{\vspace{0.6em}}
   \cvevent{2025}%
           {Système IoT de Détection d'Anomalies de Véhicule}%
           {React · Arduino · MQTT · Supabase}{Académique}%
@@ -185,7 +199,7 @@ Jeux Vidéo\\[0.8em]
   & \textbullet\ Supabase pour le stockage temps réel ; Hive pour le cache
     local côté React.\\
   & \textbullet\ \faGithub\ \texttt{https://github.com/yesser147/SafeRide}\\
-  \noalign{\vspace{0.9em}}
+  \noalign{\vspace{0.6em}}
   \cvevent{2025}%
           {Application Mobile — Suivi de Présence Universitaire}%
           {Flutter · XAMPP · MySQL}{Académique}%
@@ -193,27 +207,27 @@ Jeux Vidéo\\[0.8em]
            administrateurs et enseignants.}\\
   & \textbullet\ Gestion dynamique des étudiants, enseignants et classes.\\
   & \textbullet\ \faGithub\ \texttt{https://github.com/yesser147/projet\_mobil}\\
-  \noalign{\vspace{0.9em}}
+  \noalign{\vspace{0.6em}}
   \cvevent{2025}%
           {Architecture Réseau d'Entreprise Universitaire}%
           {EVE-NG · Cisco iOS · Routage}{Académique}%
           {Conception, déploiement et simulation d'une topologie réseau universitaire complète avec des politiques de routage et des contrôles d'accès sécurisés.}\\
   & \textbullet\ Mise en place d'environnements réseau isolés avec des niveaux de privilèges et des limites de bande passante distincts pour les administrateurs, les enseignants et les étudiants.\\
-  \noalign{\vspace{0.9em}}
+  \noalign{\vspace{0.6em}}
   \cvevent{2025}%
           {Plateforme de Réseau Professionnel Full-Stack}%
           {Express.js · Node.js · MongoDB}{Académique}%
           {Plateforme de type LinkedIn — gestion de profils, fils d'actualité
            et relations backend avec authentification sécurisée.}\\
   & \textbullet\ \faGithub\ \texttt{https://github.com/yesser147/linkedinSocialMedia}\\
-  \noalign{\vspace{0.9em}}
+  \noalign{\vspace{0.6em}}
   \cvevent{2024}%
           {Classification \& Visualisation de Données}%
           {Python · Machine Learning}{Académique}%
           {Pipelines de classification avec prétraitement automatisé et
            visualisation des performances. Stack : Scikit-learn, Pandas, Matplotlib.}\\
   & \textbullet\ \faGithub\ \texttt{https://github.com/yesser147/ml}\\
-  \noalign{\vspace{0.9em}}
+  \noalign{\vspace{0.6em}}
   \cvevent{2024}%
           {Application Desktop — Réseau Professionnel}%
           {Java 8 · JavaFX · Scene Builder}{Académique}%
@@ -221,7 +235,7 @@ Jeux Vidéo\\[0.8em]
            des interactions graphiques.}
 \end{tabular}
 
-\vspace{1.6em}
+\vspace{1em}
 
 % ── Certifications + Compétences transversales | Langues ─────
 \begin{minipage}[t]{0.42\textwidth}
@@ -235,7 +249,7 @@ Jeux Vidéo\\[0.8em]
   Certiport & Microsoft Specialist Word
 \end{tabular}
 
-\vspace{1em}
+\vspace{0.6em}
 \section*{Compétences Transversales}
 \begin{tabular}{@{}l @{\hspace{0.8em}} l@{}}
   \textbullet\ Travail en équipe  & \textbullet\ Communication\\
