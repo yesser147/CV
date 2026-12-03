@@ -82,7 +82,7 @@ const CONTENT = {
 
   /* ─────────────── Education (newest first) ─────────────── */
   education: [
-    { period: "2024 – 2025", title: "Cycle Ingénieur — Génie Logiciel", place: "Fac de Science de Bizerte" },
+    { period: "2024 – 2027", title: "Cycle Ingénieur — Génie Logiciel (3ème année)", place: "Fac de Science de Bizerte" },
     { period: "2022 – 2024", title: "Cycle Préparatoire Intégré",       place: "Fac de Science de Bizerte" },
     { period: "2018 – 2022", title: "Bac Technique (Mention Bien)",     place: "Lycée Farhat Hached, Bizerte" },
   ],
